@@ -1,0 +1,110 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+
+    /* BACKGROUND GAMBAR (PASTIKAN FILE ADA DI FOLDER YANG SAMA) */
+    background-image: url("fakultas.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* overlay gelap biar tulisan jelas */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+
+.container {
+    width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+h2, h3 {
+    text-align: center;
+    color: #ff6a00;
+}
+
+/* menu */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.menu button {
+    width: 48%;
+    padding: 10px;
+    background: #ff6a00;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.menu button:hover {
+    background: #e65c00;
+}
+
+/* input */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* tombol form */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    background: #ff6a00;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* tabel */
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #ff6a00;
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* tombol admin */
+button:nth-child(1) {
+    background: green;
+}
+
+button:nth-child(2) {
+    background: red;
+}
